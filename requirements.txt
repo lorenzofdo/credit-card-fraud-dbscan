@@ -1,0 +1,10 @@
+# Library versions were not recorded in the original environment (not pinned).
+pandas
+numpy
+scipy
+scikit-learn
+imbalanced-learn
+matplotlib
+seaborn
+tqdm
+jupyter
